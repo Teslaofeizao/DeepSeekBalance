@@ -22,10 +22,10 @@
 ## 📱 截图预览
 
 ### 桌面小组件
-![Widget Preview](https://via.placeholder.com/400x200?text=Widget+Preview)
+![Widget Preview](.static/widget.jpg)
 
 ### 应用界面
-![App Preview](https://via.placeholder.com/300x600?text=App+Preview)
+![App Preview](.static/main.jpg)
 
 ## 🚀 快速开始
 
