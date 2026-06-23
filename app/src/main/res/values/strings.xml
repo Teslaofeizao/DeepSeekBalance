@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepSeek 余额</string>
+    <string name="title_api_key">API Key 配置</string>
+    <string name="hint_api_key">请输入 DeepSeek API Key</string>
+    <string name="btn_save_key">保存 Key</string>
+    <string name="btn_clear_key">清除 Key</string>
+    <string name="label_key_status">Key 状态</string>
+    <string name="status_configured">✅ 已配置</string>
+    <string name="status_not_configured">⚠️ 未配置</string>
+    <string name="label_balance_preview">余额预览</string>
+    <string name="btn_refresh">刷新余额</string>
+    <string name="hint_widget">💡 提示：长按桌面 → 添加小部件 → 找到「DeepSeek 余额」即可添加到桌面</string>
+    <string name="label_total_balance">总余额</string>
+    <string name="label_granted_balance">充值余额</string>
+    <string name="label_topped_up_balance">赠送余额</string>
+    <string name="label_last_refresh">上次更新</string>
+    <string name="text_never_refreshed">从未刷新</string>
+    <string name="text_loading">加载中...</string>
+</resources>

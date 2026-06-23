@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DeepSeek 蓝白主题配色 -->
+    
+    <!-- 主色调 - DeepSeek 深蓝 -->
+    <color name="deepseek_primary">#1E40AF</color>
+    <color name="deepseek_primary_light">#3B82F6</color>
+    <color name="deepseek_primary_dark">#1E3A8A</color>
+    <color name="deepseek_primary_container">#DBEAFE</color>
+    
+    <!-- 强调色 - 亮蓝色 -->
+    <color name="deepseek_accent">#06B6D4</color>
+    <color name="deepseek_accent_light">#22D3EE</color>
+    
+    <!-- 背景色 -->
+    <color name="deepseek_background">#FFFFFF</color>
+    <color name="deepseek_surface">#F8FAFC</color>
+    <color name="deepseek_surface_elevated">#FFFFFF</color>
+    
+    <!-- 文字颜色 -->
+    <color name="deepseek_on_primary">#FFFFFF</color>
+    <color name="deepseek_on_background">#1E293B</color>
+    <color name="deepseek_on_surface">#334155</color>
+    <color name="deepseek_on_surface_variant">#64748B</color>
+    
+    <!-- 辅助颜色 -->
+    <color name="deepseek_border">#E2E8F0</color>
+    <color name="deepseek_divider">#CBD5E1</color>
+    
+    <!-- 成功/错误状态 -->
+    <color name="deepseek_success">#10B981</color>
+    <color name="deepseek_error">#EF4444</color>
+    
+    <!-- Legacy colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

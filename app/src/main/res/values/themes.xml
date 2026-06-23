@@ -1,0 +1,74 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- DeepSeek 蓝白主题 - 日间模式 -->
+    <style name="Base.Theme.DeepSeekBalanceWidget" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 主色调 -->
+        <item name="colorPrimary">@color/deepseek_primary</item>
+        <item name="colorPrimaryVariant">@color/deepseek_primary_dark</item>
+        <item name="colorOnPrimary">@color/deepseek_on_primary</item>
+        <item name="colorPrimaryContainer">@color/deepseek_primary_container</item>
+        
+        <!-- 强调色 -->
+        <item name="colorAccent">@color/deepseek_accent</item>
+        <item name="colorSecondary">@color/deepseek_accent</item>
+        <item name="colorSecondaryContainer">@color/deepseek_primary_container</item>
+        
+        <!-- 背景色 -->
+        <item name="android:colorBackground">@color/deepseek_background</item>
+        <item name="colorOnBackground">@color/deepseek_on_background</item>
+        
+        <!-- 表面色 -->
+        <item name="colorSurface">@color/deepseek_surface</item>
+        <item name="colorSurfaceVariant">@color/deepseek_surface_elevated</item>
+        <item name="colorOnSurface">@color/deepseek_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/deepseek_on_surface_variant</item>
+        
+        <!-- 边框和分割线 -->
+        <item name="colorOutline">@color/deepseek_border</item>
+        <item name="android:divider">@color/deepseek_divider</item>
+        
+        <!-- 状态颜色 -->
+        <item name="colorError">@color/deepseek_error</item>
+        
+        <!-- 卡片样式 -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.DeepSeek.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.DeepSeek.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.DeepSeek.Large</item>
+        
+        <!-- 文字样式 -->
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.DeepSeek.HeadlineSmall</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.DeepSeek.TitleMedium</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.DeepSeek.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.DeepSeek.BodySmall</item>
+    </style>
+
+    <!-- 形状样式 - 圆润设计 -->
+    <style name="ShapeAppearance.DeepSeek.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">8dp</item>
+    </style>
+    <style name="ShapeAppearance.DeepSeek.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">16dp</item>
+    </style>
+    <style name="ShapeAppearance.DeepSeek.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <!-- 文字样式 -->
+    <style name="TextAppearance.DeepSeek.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/deepseek_on_background</item>
+    </style>
+    <style name="TextAppearance.DeepSeek.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/deepseek_on_surface</item>
+    </style>
+    <style name="TextAppearance.DeepSeek.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/deepseek_on_surface_variant</item>
+    </style>
+    <style name="TextAppearance.DeepSeek.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:textColor">@color/deepseek_on_surface_variant</item>
+    </style>
+
+    <style name="Theme.DeepSeekBalanceWidget" parent="Base.Theme.DeepSeekBalanceWidget" />
+</resources>

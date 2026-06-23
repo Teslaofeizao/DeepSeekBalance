@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/wave_vector.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <path
+        android:fillColor="#3C5DFF"
+        android:pathData="M0,60 Q25,30 50,60 T100,60 L100,100 L0,100 Z" />
+</vector>
